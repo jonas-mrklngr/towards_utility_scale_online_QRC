@@ -1,0 +1,323 @@
+{
+ "name": "fez12_L2_pilot",
+ "created": "2026-11-25T12:09:33+00:00",
+ "backend": "ibm_fez",
+ "fake": null,
+ "layout": "patches",
+ "qubit_layout": "free",
+ "opt_level": 3,
+ "chunk": 250,
+ "barriers": false,
+ "layout_phys": [
+  138,
+  131,
+  132,
+  135,
+  134,
+  133,
+  119,
+  113,
+  112,
+  111,
+  114,
+  115
+ ],
+ "params": {
+  "a_in": 2.63,
+  "J": 1.568,
+  "h": 0.768,
+  "b": 0.61,
+  "J_std": 0.0,
+  "h_std": 0.0,
+  "b_std": 0.0,
+  "backend_seed": 1234,
+  "reset_ratio": 0.375,
+  "k": null,
+  "placement": "kcenter",
+  "observables": "local2",
+  "bell_init": true
+ },
+ "T": [
+  25,
+  150
+ ],
+ "washout": 5,
+ "n_steps": 30,
+ "runs": [
+  {
+   "T": 25,
+   "washout": 5,
+   "n_steps": 30,
+   "suffix": "_T25"
+  },
+  {
+   "T": 150,
+   "washout": 30,
+   "n_steps": 180,
+   "suffix": "_T150"
+  }
+ ],
+ "data_seeds": [
+  101
+ ],
+ "shots": 10000,
+ "rep_delay": 0.00025,
+ "defective_qubits": [
+  27,
+  28,
+  32,
+  33,
+  63,
+  64,
+  71,
+  72,
+  73,
+  102,
+  103,
+  148,
+  149
+ ],
+ "used_qubits": [
+  111,
+  112,
+  113,
+  114,
+  115,
+  119,
+  131,
+  132,
+  133,
+  134,
+  135,
+  138
+ ],
+ "patches": [
+  {
+   "label": "L2",
+   "layout_seed": 2,
+   "phys": [
+    138,
+    131,
+    132,
+    135,
+    134,
+    133,
+    119,
+    113,
+    112,
+    111,
+    114,
+    115
+   ],
+   "k": 4,
+   "n": 12,
+   "io": [
+    0,
+    5,
+    9,
+    11
+   ],
+   "io_phys": [
+    138,
+    133,
+    111,
+    115
+   ],
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     10,
+     11
+    ]
+   ],
+   "n_layers": 3,
+   "n_encoding_bricks": 6,
+   "reservoir_class": 0,
+   "phys_ref": [
+    108,
+    109,
+    118,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    138,
+    151
+   ]
+  }
+ ],
+ "per_step": {
+  "step_duration_s": 4.088000000000001e-06,
+  "two_qubit_per_step": 22.0,
+  "instructions_per_step": 226.0,
+  "ops_per_step": {
+   "reset": 4.0,
+   "measure": 4.0,
+   "rz": 100.0,
+   "cz": 22.0,
+   "sx": 96.0
+  },
+  "init_duration_s": 0.0
+ },
+ "estimate": {
+  "per_shot_s": [
+   0.00037264000000000004,
+   0.0009858400000000002
+  ],
+  "per_pub_s": [
+   3.7264000000000004,
+   9.858400000000001
+  ],
+  "per_job_s": 18.5848,
+  "total_s": 18.5848,
+  "two_qubit_per_job": 4620.0,
+  "executions_per_job": 20000
+ },
+ "circuits": {
+  "D101_T25": {
+   "data_seed": 101,
+   "T": 25,
+   "two_qubit": 660,
+   "size": 6814,
+   "ops": {
+    "rz": 3018,
+    "sx": 2896,
+    "cz": 660,
+    "measure": 120,
+    "reset": 120
+   },
+   "duration_s": 0.00012263999999999944,
+   "build_s": 0.052697269013151526,
+   "payload_mb": 0.028663,
+   "qpy_gz_mb": 0.020704
+  },
+  "D101_T150": {
+   "data_seed": 101,
+   "T": 150,
+   "two_qubit": 3960,
+   "size": 40714,
+   "ops": {
+    "rz": 18018,
+    "sx": 17296,
+    "cz": 3960,
+    "measure": 720,
+    "reset": 720
+   },
+   "duration_s": 0.0007358400000000283,
+   "build_s": 0.33562021801481023,
+   "payload_mb": 0.165223,
+   "qpy_gz_mb": 0.120187
+  }
+ },
+ "limits": {
+  "two_qubit_per_job": [
+   4620.0,
+   5000000
+  ],
+  "instructions_per_qubit (mean, approx)": [
+   3954.9999999999995,
+   26800000
+  ],
+  "executions_per_job": [
+   20000,
+   10000000
+  ]
+ },
+ "t_max": {
+  "available_s": 545.0,
+  "by_time": {
+   "1.0": 11058,
+   "1.5": 7372,
+   "2.0": 5529,
+   "3.0": 3686
+  },
+  "by_2q": 189393,
+  "fits_up_to_f": 62.9018730779983
+ },
+ "compare_simulation": "# same reservoir graph, but on the BFS reference qubits (device noise differs from the transpiler-chosen qubits; for those use `hardware.py simulate --noise device`)\npython production.py --name fez12_L2_pilot_sim --backend FakeFez --n_qubits 12 --reset_ratio 0.375 --placement kcenter --a_in 2.63 --J 1.568 --h 0.768 --b 0.61 --backend_seed 1234 --T 150 --washout_ratio 0.2 --layout_seeds 2 --data_seeds 101 --simulator_seeds 1,1001,2001,3001,4001,5001,6001,7001,8001,9001 --shots 10000 [--noise ideal]",
+ "register_layout": "register p<i>: bit t*k + j = step t, I/O qubit io[j] of patch i (io sorted, logical index into phys); one PUB per entry of runs, in order",
+ "submit_options": {
+  "default_shots": 10000,
+  "dynamical_decoupling": {
+   "enable": true,
+   "sequence_type": "XpXm",
+   "extra_slack_distribution": "middle",
+   "scheduling_method": "alap",
+   "skip_reset_qubits": false
+  },
+  "execution": {
+   "init_qubits": true,
+   "rep_delay": null,
+   "scheduler_timing": false,
+   "stretch_values": false,
+   "meas_type": "classified"
+  },
+  "twirling": {
+   "enable_gates": true,
+   "enable_measure": false,
+   "group": "pauli",
+   "num_randomizations": "auto",
+   "shots_per_randomization": "auto",
+   "strategy": "active-accum"
+  },
+  "max_execution_time": 30,
+  "simulator": {
+   "angle_decimals": 5,
+   "layer_noise_model": null,
+   "seed_simulator": null,
+   "warn_absent": true
+  },
+  "experimental": {},
+  "environment": {
+   "log_level": "WARNING",
+   "job_tags": [
+    "fez12_L2_pilot"
+   ],
+   "private": false,
+   "max_execution_time": null,
+   "image": null
+  }
+ }
+}

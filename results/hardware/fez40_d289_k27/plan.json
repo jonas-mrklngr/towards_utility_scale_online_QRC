@@ -1,0 +1,647 @@
+{
+ "name": "fez40_d289_k27",
+ "created": "2026-12-03T05:51:10+00:00",
+ "backend": "ibm_fez",
+ "fake": null,
+ "layout": "single",
+ "qubit_layout": "free",
+ "opt_level": 3,
+ "chunk": 0,
+ "barriers": false,
+ "dd_local": "XpXm",
+ "layout_phys": [
+  107,
+  97,
+  98,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  78,
+  71,
+  70,
+  69,
+  68,
+  67,
+  66,
+  58,
+  57,
+  42,
+  52,
+  51,
+  50,
+  49,
+  48,
+  47,
+  46,
+  45,
+  44,
+  43,
+  56,
+  38,
+  37,
+  28,
+  29,
+  30,
+  24,
+  25,
+  26
+ ],
+ "params": {
+  "a_in": 1.2254929962466747,
+  "J": 0.7382912465810488,
+  "h": 0.405676236530804,
+  "b": 1.8924913488809896,
+  "J_std": 0.0,
+  "h_std": 0.0,
+  "b_std": 0.0,
+  "backend_seed": 1234,
+  "reset_ratio": null,
+  "k": 27,
+  "n_enc": null,
+  "encoding_ratio": 0.667,
+  "placement": "kcenter",
+  "observables": "local2",
+  "bell_init": true
+ },
+ "T": 3900,
+ "washout": 780,
+ "n_steps": 4680,
+ "runs": [
+  {
+   "T": 3900,
+   "washout": 780,
+   "n_steps": 4680,
+   "suffix": ""
+  }
+ ],
+ "data_seeds": [
+  101
+ ],
+ "shots": 10000,
+ "rep_delay": 0.00025,
+ "defective_qubits": [
+  27,
+  28,
+  32,
+  33,
+  35,
+  63,
+  64,
+  71,
+  72,
+  73,
+  102,
+  103,
+  148,
+  149
+ ],
+ "used_qubits": [
+  24,
+  25,
+  26,
+  28,
+  29,
+  30,
+  37,
+  38,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  56,
+  57,
+  58,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  78,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  97,
+  98,
+  107
+ ],
+ "layout_defects": {
+  "defective_in_patch": [],
+  "flagged_via_unused_couplers": [
+   28,
+   71
+  ]
+ },
+ "patches": [
+  {
+   "label": "single40",
+   "layout_seed": null,
+   "phys": [
+    107,
+    97,
+    98,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    78,
+    71,
+    70,
+    69,
+    68,
+    67,
+    66,
+    58,
+    57,
+    42,
+    52,
+    51,
+    50,
+    49,
+    48,
+    47,
+    46,
+    45,
+    44,
+    43,
+    56,
+    38,
+    37,
+    28,
+    29,
+    30,
+    24,
+    25,
+    26
+   ],
+   "k": 27,
+   "n": 40,
+   "io": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    15,
+    17,
+    19,
+    20,
+    21,
+    23,
+    25,
+    28,
+    31,
+    32,
+    34,
+    36,
+    37,
+    39
+   ],
+   "io_phys": [
+    107,
+    97,
+    98,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    78,
+    71,
+    68,
+    66,
+    57,
+    42,
+    52,
+    50,
+    48,
+    45,
+    56,
+    38,
+    28,
+    30,
+    24,
+    26
+   ],
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     11,
+     14
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     12,
+     18
+    ],
+    [
+     13,
+     14
+    ],
+    [
+     14,
+     15
+    ],
+    [
+     15,
+     16
+    ],
+    [
+     16,
+     17
+    ],
+    [
+     16,
+     19
+    ],
+    [
+     18,
+     22
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     20,
+     30
+    ],
+    [
+     21,
+     22
+    ],
+    [
+     22,
+     23
+    ],
+    [
+     23,
+     24
+    ],
+    [
+     24,
+     25
+    ],
+    [
+     24,
+     32
+    ],
+    [
+     25,
+     26
+    ],
+    [
+     26,
+     27
+    ],
+    [
+     27,
+     28
+    ],
+    [
+     28,
+     29
+    ],
+    [
+     28,
+     33
+    ],
+    [
+     29,
+     30
+    ],
+    [
+     30,
+     31
+    ],
+    [
+     32,
+     35
+    ],
+    [
+     33,
+     38
+    ],
+    [
+     34,
+     35
+    ],
+    [
+     35,
+     36
+    ],
+    [
+     37,
+     38
+    ],
+    [
+     38,
+     39
+    ]
+   ],
+   "n_layers": 3,
+   "n_encoding_bricks": 14,
+   "n_enc": 9,
+   "enc_bricks": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     15,
+     16
+    ],
+    [
+     18,
+     22
+    ],
+    [
+     20,
+     30
+    ],
+    [
+     32,
+     35
+    ],
+    [
+     33,
+     38
+    ]
+   ],
+   "enc_qubits": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    15,
+    16,
+    18,
+    20,
+    22,
+    30,
+    32,
+    33,
+    35,
+    38
+   ],
+   "reservoir_class": null,
+   "phys_ref": [
+    25,
+    37,
+    38,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    57,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    77,
+    78,
+    79,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    97,
+    98,
+    106,
+    107,
+    108,
+    110,
+    111,
+    112
+   ]
+  }
+ ],
+ "per_step": {
+  "step_duration_s": 4.320000000000004e-06,
+  "two_qubit_per_step": 96.0,
+  "instructions_per_step": 1343.5,
+  "ops_per_step": {
+   "cz": 96.0,
+   "rz": 542.0,
+   "x": 77.0,
+   "measure": 27.0,
+   "reset": 27.0,
+   "delay": 136.5,
+   "sx": 438.0
+  },
+  "init_duration_s": 9.199999999999505e-08
+ },
+ "estimate": {
+  "per_shot_s": 0.02046769200000002,
+  "per_pub_s": [
+   204.6769200000002
+  ],
+  "per_job_s": 209.6769200000002,
+  "total_s": 209.6769200000002,
+  "two_qubit_per_job": 449280.0,
+  "executions_per_job": 10000
+ },
+ "circuits": {
+  "D101": {
+   "data_seed": 101,
+   "T": 3900,
+   "two_qubit": 449293,
+   "size": 6499236,
+   "ops": {
+    "rz": 2586882,
+    "sx": 2048814,
+    "delay": 749191,
+    "cz": 449293,
+    "x": 412336,
+    "measure": 126360,
+    "reset": 126360
+   },
+   "duration_s": 0.02021769200002727,
+   "build_s": 44443.403695108,
+   "payload_mb": 27.489711,
+   "qpy_gz_mb": 19.686122,
+   "dd_local": {
+    "sequence": "XpXm",
+    "dd_s": 44347.599957115,
+    "duration_before_s": 0.020217692000012114,
+    "duration_after_s": 0.02021769200002727
+   }
+  }
+ },
+ "limits": {
+  "two_qubit_per_job": [
+   449280.0,
+   5000000
+  ],
+  "instructions_per_qubit (mean, approx)": [
+   157189.5,
+   26800000
+  ],
+  "executions_per_job": [
+   10000,
+   10000000
+  ]
+ },
+ "t_max": {
+  "available_s": 545.0,
+  "by_time": {
+   "1.0": 10464,
+   "1.5": 6976,
+   "2.0": 5232,
+   "3.0": 3488
+  },
+  "by_2q": 43402,
+  "fits_up_to_f": 2.683301084203859
+ },
+ "compare_simulation": null,
+ "register_layout": "register p<i>: bit t*k + j = step t, I/O qubit io[j] of patch i (io sorted, logical index into phys); one PUB per entry of runs, in order",
+ "submit_options": {
+  "default_shots": 10000,
+  "dynamical_decoupling": {
+   "enable": false,
+   "sequence_type": "XX",
+   "extra_slack_distribution": "middle",
+   "scheduling_method": "alap",
+   "skip_reset_qubits": false
+  },
+  "execution": {
+   "init_qubits": true,
+   "rep_delay": null,
+   "scheduler_timing": false,
+   "stretch_values": false,
+   "meas_type": "classified"
+  },
+  "twirling": {
+   "enable_gates": false,
+   "enable_measure": false,
+   "group": "pauli",
+   "num_randomizations": "auto",
+   "shots_per_randomization": "auto",
+   "strategy": "active-accum"
+  },
+  "max_execution_time": 360,
+  "simulator": {
+   "angle_decimals": 5,
+   "layer_noise_model": null,
+   "seed_simulator": null,
+   "warn_absent": true
+  },
+  "experimental": {},
+  "environment": {
+   "log_level": "WARNING",
+   "job_tags": [
+    "fez40_d289_k27"
+   ],
+   "private": false,
+   "max_execution_time": null,
+   "image": null
+  }
+ }
+}

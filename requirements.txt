@@ -1,0 +1,10 @@
+# qiskit / qiskit-aer are pinned because results (transpilation, noise model) depend on them.
+qiskit==2.6.2
+qiskit-aer==0.18.2
+numpy>=2.0
+scipy>=1.13
+networkx>=3.2
+matplotlib>=3.8
+# fake IBM backends (--backend FakeFez) and IBM device runs. Pinned: `submit --primitive server`
+# needs qiskit_ibm_runtime.server_side (removed in 0.53), --dd_local its executor DD pass manager.
+qiskit-ibm-runtime==0.52.1

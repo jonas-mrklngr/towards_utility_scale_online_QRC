@@ -1,0 +1,2 @@
+results/hardware/*/shots_*.npz filter=lfs diff=lfs merge=lfs -text
+results/hardware/*/features_*.npz filter=lfs diff=lfs merge=lfs -text
